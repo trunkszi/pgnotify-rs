@@ -9,8 +9,8 @@ license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
 uarch = { git = "https://github.com/trunkszi/uarch-rs.git", branch = "main", default-features = false, features = ["std"] }
-pq-sys = { version = "=0.7.6", default-features = false, features = ["bundled_without_openssl"] }
-diesel = { version = "=2.3.14", default-features = false, features = ["postgres", "r2d2", "32-column-tables"] }
+pq-sys = { version = "0.7.6", default-features = false, features = ["bundled_without_openssl"] }
+diesel = { version = "2.3.14", default-features = false, features = ["postgres", "32-column-tables"] }
 sonic-rs = { version = "0.5.11", default-features = false }
 liburing = { git = "https://github.com/trunkszi/liburing-rs.git", branch = "main", default-features = false }
 thiserror = { version = "2", default-features = false }
