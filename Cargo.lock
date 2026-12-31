@@ -985,7 +985,7 @@ dependencies = [
 [[package]]
 name = "uarch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#7d886f205fd652bbcfaf6aa8104e53b253734bf4"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-arch",
  "uarch-core",
@@ -996,7 +996,7 @@ dependencies = [
 [[package]]
 name = "uarch-arch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#7d886f205fd652bbcfaf6aa8104e53b253734bf4"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-core",
  "uarch-tiers",
@@ -1005,7 +1005,7 @@ dependencies = [
 [[package]]
 name = "uarch-core"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#7d886f205fd652bbcfaf6aa8104e53b253734bf4"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "thiserror",
 ]
@@ -1013,7 +1013,7 @@ dependencies = [
 [[package]]
 name = "uarch-macros"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#7d886f205fd652bbcfaf6aa8104e53b253734bf4"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1024,7 +1024,7 @@ dependencies = [
 [[package]]
 name = "uarch-tiers"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#7d886f205fd652bbcfaf6aa8104e53b253734bf4"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 
 [[package]]
 name = "unicode-ident"
